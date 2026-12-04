@@ -12,7 +12,7 @@ This is my personal corner. Whatever I try out on the side ends up here: small t
 <p align="center">
 <b>Get in touch</b>
 <br><br>
-<a href="https://matrix.to/#/@vredix:matrix.openvuture.com"><img src="assets/links/matrix.png" alt="Matrix" height="32"></a>&nbsp;<a href="https://lemmy.openvuture.com/u/vredix"><img src="assets/links/lemmy.png" alt="Lemmy" height="32"></a>&nbsp;<a href="https://www.instagram.com/openvuture/"><img src="assets/links/instagram.png" alt="Instagram" height="32"></a>
+<a href="https://matrix.to/#/@vredix:matrix.openvuture.com"><img src="assets/links/matrix.png" alt="Matrix" height="32"></a>&nbsp;<a href="https://lemmy.openvuture.com/u/vredix"><img src="assets/links/lemmy.png" alt="Lemmy" height="32"></a>&nbsp;<a href="https://mastodon.openvuture.com/@vredix"><img src="assets/links/mastodon.png" alt="Mastodon" height="32"></a>&nbsp;<a href="https://pixelfed.openvuture.com/vredix"><img src="assets/links/pixelfed.png" alt="Pixelfed" height="32"></a>&nbsp;<a href="https://www.instagram.com/openvuture/"><img src="assets/links/instagram.png" alt="Instagram" height="32"></a>
 </p>
 
 <br>
